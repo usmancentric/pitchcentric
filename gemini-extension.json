@@ -1,0 +1,14 @@
+{
+  "name": "pitchcentric",
+  "version": "1.0.0",
+  "description": "Find podcasts ready to book you this week, write pitches grounded in the latest episodes, and send them from your own inbox. 1,000,000+ shows scored by Booking Probability.",
+  "mcpServers": {
+    "pitchcentric": {
+      "httpUrl": "https://pitchcentric.com/mcp",
+      "timeout": 60000,
+      "authProviderType": "dynamic_discovery",
+      "oauth": { "enabled": true }
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
